@@ -1,0 +1,140 @@
+const BOOKS = [
+  {
+    slug: "fisiologia-do-casamento",
+    title: "Fisiologia do Casamento",
+    author: "de Honoré de Balzac",
+    cover: "images/fisiologia-do-casamento.png",
+    marbled: "images/fisiologia-do-casamento-MARBLED.png",
+    buyLink: "https://amzn.to/3vf93FX",
+    buyText: "Compre já o seu exemplar",
+    featured: true,
+    html: `
+      <p>Uma das primeiras obras de Honoré de Balzac, um ensaio ferino, provocador e hilário sobre o casamento nas classes ricas e ociosas da França do começo do século XIX.</p>
+      <img src="images/fisiologia-balzac-portrait.jpg" alt="Retrato de Honoré de Balzac">
+      <p>Lançado em Paris em 1829, sob pena de "um jovem solteiro", <em>Fisiologia do Casamento</em> alcança o escândalo e o sucesso comercial. É a obra que lançará as bases de sua Comédia Humana.</p>
+      <blockquote><p>"Já não podemos rir do governo, meus amigos, desde que ele encontrou um meio de levantar mil e quinhentos milhões de impostos. [...] Portanto, na época presente, em França, só resta o casamento como assunto visível."</p></blockquote>
+      <p>Descrevendo cinicamente a instituição do casamento como um empreendimento fadado ao fracasso, Balzac aventura-se em dissecar a fisiologia das relações conjugais, com casos anedóticos, reflexões históricas e filosóficas, aguda observação psicológica e muito humor. Dividindo o livro em diversas Meditações por temas, Balzac faz em <em>Fisiologia do Casamento</em> uma espécie de manual de fidelidade conjugal — cartilha para um objetivo inatingível, mas ainda assim, com preceitos práticos.</p>
+      <blockquote><p>"A experiência demonstra que existem certas classes de homens mais sujeitas do que outras a certas desgraças: assim, do mesmo modo que os gascões são exagerados, os parisienses são vaidosos; como se vê a apoplexia atacar as pessoas de pescoço curto, como o carvão (espécie de peste) dá de preferência nos carniceiros, a gota nos ricos, a saúde nos pobres, a surdez nos reis, a paralisia nos administradores, tem-se notado que certas classes de maridos são mais particularmente vítimas das paixões ilícitas."</p></blockquote>
+      <p>Embora se descreva como <em>fisiologista</em>, Balzac, aqui, é muito mais um <em>patologista</em> da infidelidade: debrida as feridas, drena o pus, expõe o abscesso e receita os mais pungentes remédios — não só metaforicamente, como literalmente. A <em>Meditação sobre a Higiene</em> oferece as mais absurdas e hilárias prescrições médicas e alimentares para afastar ou mitigar o mal da infidelidade. Mas tudo em vão. Balzac passa da vacina para o fármaco, do fármaco para a cirurgia, e da cirurgia para o analgésico. Ainda que tudo seja em vão, é um livro alegre e divertido; apesar de toda sátira, de todo cinismo, Balzac recusa-se ao papel de coveiro do casamento.</p>
+      <blockquote><p>"A palavra amor, quando aplicada à reprodução da espécie, é a mais odiosa blasfêmia que os costumes modernos têm ensinado a proferir."</p></blockquote>
+      <p>Resgatando a clássica tradução de Hardínio Lopes, em uma versão revisada e atualizada, a Editora 93 orgulha-se de trazer novamente ao mercado nacional essa grande obra pouco conhecida.</p>
+    `,
+  },
+  {
+    slug: "ultimos-pensamentos",
+    title: "Últimos Pensamentos",
+    author: "de Henri Poincaré",
+    cover: "images/ultimos-pensamentos.png",
+    marbled: "images/ultimos-pensamentos-MARBLED.png",
+    buyLink: "https://amzn.to/3QdEjgc",
+    buyText: "Compre já o seu exemplar",
+    html: `
+      <img src="images/ultimos-pensamentos-extra-1.png" alt="Imagem ilustrativa de Últimos Pensamentos">
+      <p>Jules Henri Poincaré (1854–1912), o grande matemático e filósofo da ciência francês, foi descrito como o último universalista da matemática. Dentre tantos feitos, seu trabalho contribuiu com o desenvolvimento da topologia, da teoria da relatividade e até mesmo da moderna teoria do caos, ao perceber o comportamento caótico em sistemas dinâmicos, em seu trabalho sobre o problema dos três corpos.</p>
+      <img src="images/ultimos-pensamentos-extra-2.png" alt="Imagem ilustrativa de Últimos Pensamentos">
+      <p>Em seu último livro, que temos a honra de trazer novamente ao público brasileiro, Poincaré nos brinda com nove artigos que perpassam vários temas, passando por considerações sobre o conceito de espaço e tempo na psicologia, na física e na matemática, a relação entre a matemática e a lógica, o nascente campo da mecânica quântica e considerações sobre a ética na pesquisa científica.</p>
+    `,
+  },
+  {
+    slug: "em-nome-da-imagem",
+    title: "Em nome da imagem",
+    author: "de Philipi Schneider",
+    cover: "images/em-nome-da-imagem.png",
+    marbled: "images/em-nome-da-imagem-MARBLED.png",
+    buyLink: "https://amzn.to/3GndDDR",
+    buyText: "Compre agora o seu exemplar!",
+    html: `
+      <h3>Um romance perturbador sobre os limites éticos da arte</h3>
+      <p>Edgar Meirelles é um fotógrafo publicitário bem-sucedido, porém enfastiado com sua situação. Quando não está fotografando carros, eletrodomésticos e modelos em roupas íntimas para grandes lojas de varejo, ele realiza suas pequenas mostras de fotografia artística. Porém, isso não é suficiente.</p>
+      <p>Amos Susskind é um fotógrafo de arte, cuja obra se caracteriza pelo macabro, pelo insólito e pelo chocante. Animais mortos, partes de corpos humanos, cadáveres, fetos em jarros são alguns dos temas de suas fotografias.</p>
+      <p>No ano de 1991, Edgar Meirelles, à época um jovem estudante, trabalhou para Amos Susskind, em São Paulo, ajudando-o na criação de uma obra inédita. A experiência de trabalhar com Amos Susskind marcou Edgar definitivamente, desenhando o seu futuro.</p>
+      <p>Buscando reviver a ambição artística de sua juventude, ele decide fazer um documentário sobre o fotógrafo americano Amos Susskind, que ele havia conhecido e com quem havia trabalhado vinte e seis anos antes.</p>
+      <p>Edgar encontra Amos doente em sua casa nos Estados Unidos. Na entrevista, Amos revela a Edgar um grande segredo: a sua obra-prima perdida havia sido realizada no Brasil, no ano de 1992. O registro fotográfico de um assassinato.</p>
+      <p>Esse é o ponto de partida do romance de estreia do autor Philipi Schneider, <em>Em nome da imagem</em>, um livro tenso, estranho e perturbador, que percorre um período de vinte e seis anos, passando por três países, apresentando uma galeria de personagens insólitos e cenas marcantes.</p>
+      <img src="images/em-nome-da-imagem-filmstrip.png" alt="Imagem ilustrativa de Em nome da imagem">
+      <blockquote><p>"Dois dias depois, um soldado foi atingido por uma explosão, talvez um morteiro, não tenho certeza. Era um rapaz louro, bonito, pele rosada, um típico jovem do interior americano. Ele teve a perna destroçada e acabou perdendo muito sangue. Seus companheiros foram até ele e estavam prestando os primeiros socorros. A fumaça das explosões criava um grande difusor natural, amaciando a dureza daquele miserável sol vietnamita. Seu rosto estava pálido, branco, de uma alvura tão perfeita, quase de uma musa de um poeta romântico. Seus olhos estavam semicerrados, em uma expressão perdida; a figura lembrava muito a famosa foto do Nietzsche adoentado, mas sem aquele olhar profundo e delirante. Se Nietzsche, moribundo, tivesse feito as pazes com Deus, aquela seria sua expressão. O quadro inteiro era lindo. Aquele jovem, com a vida se esvaindo de seu corpo gota a gota, foi a melhor fotografia que eu já perdi. Foi o que inspirou meu caminho na arte."</p></blockquote>
+      <p class="book-subtitle">— Fala do personagem Amos Susskind, <em>Em nome da imagem</em>.</p>
+      <img src="images/em-nome-da-imagem-extra-3.png" alt="Imagem ilustrativa de Em nome da imagem">
+    `,
+  },
+  {
+    slug: "noventa-e-tres",
+    title: "Noventa e três",
+    author: "de Victor Hugo",
+    cover: "images/noventa-e-tres.png",
+    marbled: "images/noventa-e-tres-MARBLED.png",
+    buyLink: "https://amzn.to/3if7rFa",
+    buyText: "Compre agora o seu exemplar",
+    html: `
+      <h3>O último romance de Victor Hugo! Uma dramática história sobre a Guerra Civil durante a Revolução Francesa.</h3>
+      <img src="images/noventa-e-tres-extra-1.png" alt="Imagem ilustrativa de Noventa e três">
+      <p>É com orgulho que trazemos ao leitor o último romance de Victor Hugo, <em>Noventa e três</em>, novamente em uma edição impressa após décadas fora de catálogo. Foi publicado originalmente em 1874, três anos após a violência que percorreu a capital francesa durante a Comuna de Paris.</p>
+      <p>No ano de 1793, em pleno reinado do Terror, a região da Vendeia insurge-se contra a Revolução Francesa, travando uma sangrenta guerra civil, que pôs em lados opostos cidadãos do mesmo país. Nesse romance, temos de um lado o Marquês de Lantenac, líder da contrarrevolução realista, e de outro, seu sobrinho Gauvain, chefe de um batalhão revolucionário; dois familiares em lados opostos de um conflito bárbaro. A luta entre campo e cidade, entre brancos e azuis, entre tradição e revolução — e os inocentes vitimados no conflito — é o tema deste que foi o último romance de Victor Hugo, publicado em 1874.</p>
+      <img src="images/noventa-e-tres-victor-hugo-portrait.jpg" alt="Retrato de Victor Hugo">
+      <p>O livro expõe o conflito entre duas visões de mundo, o realismo reacionário, representando a tradição, o campo, a religião e a nobreza, opondo-se ao republicanismo revolucionário, que velozmente destruía as antigas hierarquias, trazendo — e muitas vezes impondo — os novos valores de igualdade e cidadania. Mesmo sendo um defensor da Revolução, Victor Hugo não se omitiu quanto aos seus erros e suas contradições.</p>
+      <blockquote><p>"No triunfo que começava a despontar, duas formas de república achavam-se em face uma da outra, a república do terror e a república da clemência, uma querendo vencer por meio do rigor e a outra por meio da doçura. Qual delas prevaleceria?"</p></blockquote>
+      <img src="images/noventa-e-tres-salvador-mendonca.png" alt="Salvador de Mendonça, tradutor de Noventa e três">
+      <h3>Traduzido por um Imortal da Academia Brasileira de Letras</h3>
+      <p>A tradução apresentada é a feita por Salvador de Mendonça (1841–1913), publicada originalmente pelas Edições Garnier no mesmo ano. Salvador de Meneses Drummond Furtado de Mendonça foi advogado, jornalista, diplomata, romancista e tradutor, além de fundador da Academia Brasileira de Letras, sendo o primeiro ocupante da cadeira número 20.</p>
+      <h3>Edição comentada e ilustrada</h3>
+      <p>Nossa edição é uma edição especial, em capa dura, com notas explicativas que ajudam a contextualizar a obra, além de ricamente ilustrado: são em torno de 120 ilustrações originais, incluindo três desenhos de autoria do próprio Victor Hugo.</p>
+    `,
+  },
+  {
+    slug: "defesa-pessoal-jiu-jitsu",
+    title: "Defesa pessoal ou Jiu-Jitsu ao alcance de todos",
+    author: "de Mitsuyo Maeda",
+    cover: "images/defesa-pessoal-jiu-jitsu.png",
+    marbled: "images/defesa-pessoal-jiu-jitsu-MARBLED.png",
+    buyLink: "https://amzn.to/3LCbo1r",
+    buyText: "Compre agora o seu exemplar!",
+    html: `
+      <h3>Uma obra inédita no Brasil, do pioneiro do Jiu-Jitsu Mitsuyo Maeda, o Conde Koma, o famoso lutador que ensinou Carlos Gracie e deu origem ao Jiu-Jitsu Brasileiro</h3>
+      <p>Inédito em língua portuguesa, a Editora 93 traz ao público um importante registro da história das artes marciais modernas, o livro <em>Defesa pessoal ou Jiu-Jitsu ao alcance de todos</em>, de Mitsuyo Maeda (1878–1941), o famoso Conde Koma, lendário lutador japonês.</p>
+      <p>Conde Koma aprendeu o caminho suave na Kodokan, com um instrutor diretamente designado por Jigoro Kano, o criador do Judô. Obteve a faixa preta em 1889, e cinco anos depois, deixou o Japão para viajar pelo mundo demonstrando a eficiência do Judô e do Jiu-jitsu. Após viajar pela Europa, Estados Unidos e América Central, estabeleceu-se no Brasil em 1917, onde casou-se e ensinou os preceitos do "caminho suave".</p>
+      <p>Além de ser um dos primeiros a introduzir o Judô no Brasil, sua atuação como professor, na cidade de Belém do Pará, tendo como aluno Carlos Gracie, irmão de Hélio Gracie, lançou as sementes do que viria a ser o Jiu-jitsu Brasileiro.</p>
+      <p>Esse livro, escrito durante sua passagem por El Salvador em 1913, nos traz descrições e registros fotográficos de diversas técnicas: chaves, estrangulamentos, projeções e técnicas de defesa pessoal, além dos ensinamentos sobre hábitos saudáveis que ele preconizava.</p>
+    `,
+  },
+  {
+    slug: "a-estrela-do-sul",
+    title: "A Estrela do Sul",
+    author: "de Júlio Verne",
+    cover: "images/a-estrela-do-sul.png",
+    marbled: "images/a-estrela-do-sul-MARBLED.png",
+    buyLink: "https://amzn.to/3TqgrWj",
+    buyText: "Compre agora seu exemplar",
+    html: `
+      <h3>Cobiça e sede de conhecimento se põem nesse romance de Júlio Verne, sobre a mineração de diamantes na África Austral</h3>
+      <h3>A busca pela Estrela do Sul</h3>
+      <p>Cyprien Méré, engenheiro de minas francês, vai para a Griqualândia, na África Austral, para estudar a formação dos campos diamantíferos. Lá, apaixona-se por Alice Watkins, a encantadora filha de John Watkins, um rico e avarento inglês. O jovem e idealista engenheiro pede a mão de Alice a John Watkins em casamento, tem seu pedido recusado, por não ter posses para dar uma vida confortável à filha dele.</p>
+      <p>Cyprien então parte em busca da fortuna, arrendando uma mina de diamantes, e posteriormente tentando fabricar diamantes em vez de escavá-los. Seu experimento científico dá resultado, e ele produz um enorme diamante, apelidado de A Estrela do Sul. Quando a magnífica gema desaparece, dá-se uma incrível caçada pelas terras selvagens africanas atrás do suspeito de tê-la roubado, sujeitando os caçadores a toda sorte de perigos.</p>
+      <h3>Uma aventura no Transvaal</h3>
+      <p>Publicado em 1884, o livro se passa na região do Transvaal, acima do rio Vaal, que fica a nordeste do que hoje é a África do Sul. O romance retrata de maneira embrionária temas políticos que teriam muita importância em anos posteriores, como o conflito entre colonizadores holandeses e ingleses, que posteriormente daria origem à Segunda Guerra dos Bôeres.</p>
+      <img src="images/a-estrela-do-sul-extra-2.png" alt="Imagem ilustrativa de A Estrela do Sul">
+      <h3>Ricamente Ilustrado</h3>
+      <p>Nossa edição contém mais de sessenta ilustrações originais de Léon Benett (1839–1916), o mais importante ilustrador a trabalhar com Júlio Verne em suas obras.</p>
+      <img src="images/a-estrela-do-sul-extra-3.png" alt="Imagem ilustrativa de A Estrela do Sul">
+      <h3>De Júlio Verne, o pai da ficção científica</h3>
+      <p>Jules Gabriel Verne (1828-1905), autor de clássicos como <em>Vinte mil léguas submarinas</em>, <em>A volta ao mundo em 80 dias</em> e <em>Viagem ao centro da terra</em>, faz em <em>A Estrela do Sul</em> um incrível retrato da indústria diamantífera no que hoje é a África do Sul, com seu lado cruel e desumano, mas sem deixar de nos entregar uma aventura envolvente.</p>
+      <h3>Já à venda!</h3>
+      <p>O livro está disponível nas melhores livrarias online, em capa dura e em brochura. Compre já o seu exemplar!</p>
+    `,
+  },
+  {
+    slug: "o-vaqueano",
+    title: "O Vaqueano",
+    author: "de Apolinário Porto-Alegre",
+    cover: "images/o-vaqueano.png",
+    marbled: "images/o-vaqueano-MARBLED.png",
+    buyLink: "https://amzn.to/3Rkom69",
+    buyText: "Compre agora o seu exemplar!",
+    html: `
+      <h3>O romance precursor da literatura regionalista gaúcha</h3>
+      <p>Uma grande elegia aos pagos gaúchos. É entre a magnífica descrição das enregeladas campanhas de Vacaria que vamos conhecer José de Avençal, o Vaqueano; homem que conhece cada palmo dos pampas gaúchos, e conhecendo todos os atalhos, todas as sendas, guia Giuseppe Garibaldi, Bento Gonçalves e David Canabarro rumo a Laguna. Com a Revolução Farroupilha de fundo, temos uma história de amor e vingança, protagonizado pelo vaqueano, um homem circunspecto, soturno, traquejado na cavalgada, na caça e na peleja, marcado por uma tragédia em seu passado, assombrado pelo clamor de vingança em conflito com o amor de sua vida.</p>
+      <blockquote><p>"José de Avençal! Quem então o não conheceu, não por semelhante nome, mas pelo de Vaqueano, que vinha da profissão? Era uma natureza admirável, não tanto pelas amplas manifestações dos músculos de ferro, como pela perícia e inteligência com que guiava os exércitos da República, e a grandeza e bondade do caráter. Também jamais houvera rio-grandense que, como ele, conhecesse a Província. Não lhe escapava uma jeira de terra, ainda mesmo perdida nos ínvios sertões ou em banhados de largo perímetro. Tinha a memória fiel até para as nugas locais. Era uma verdadeira vocação. Seu calendário de nomes abraçava do capão sumido na campina à restinga do mato ou arroio de exíguos cabedais. Constituía de per si o mais exato arquivo topográfico, um mapa vivo e pitoresco."</p></blockquote>
+      <p>O Vaqueano é a obra-prima de Apolinário Porto-Alegre (1844–1944), escritor, historiador, poeta, jornalista, republicano, abolicionista. Originalmente publicada em 1872 e que a Editora 93 orgulhosamente reedita, é a primeira obra a dar origem ao regionalismo gaúcho na literatura brasileira. O romance é marcado pelas descrições líricas das paisagens e a acuidade no retrato dos tipos humanos que compõem o povo gaúcho, em seus costumes, tradições e linguagem.</p>
+      <img src="images/o-vaqueano-extra-2.webp" alt="Imagem ilustrativa de O Vaqueano">
+    `,
+  },
+];

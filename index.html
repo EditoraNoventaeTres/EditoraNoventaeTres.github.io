@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editora 93</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <img src="images/logo.png" alt="Editora 93" class="logo" width="173" height="78">
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="book-grid" class="book-grid"></div>
+  </main>
+
+  <dialog id="book-modal" class="book-modal">
+    <button id="modal-close" class="modal-close" aria-label="Fechar">&times;</button>
+    <div class="modal-content">
+      <img id="modal-image" class="modal-image" src="" alt="">
+      <div class="modal-text">
+        <h2 id="modal-title"></h2>
+        <p id="modal-author" class="book-author"></p>
+        <div id="modal-body"></div>
+        <p id="modal-buy"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="copyright">&copy; <span id="year"></span> Editora 93</p>
+    </div>
+  </footer>
+
+  <script src="js/books.js"></script>
+  <script src="js/marble-reveal.js"></script>
+  <script src="js/cover-color.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
