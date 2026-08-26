@@ -4,8 +4,8 @@
   --color-bg: #fff;
   --color-accent: #e84a43;
   --color-border: #e2e2e2;
-  --font-heading: "Playfair Display", Georgia, serif;
-  --font-body: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-heading: "Bodoni Moda", Georgia, serif;
+  --font-body: "Newsreader", Georgia, serif;
   --cover-ratio: 140 / 210;
 }
 
@@ -23,6 +23,11 @@ body {
 
 h1, h2, h3 {
   font-family: var(--font-heading);
+  /* Bodoni Moda só carrega o peso 600 — sem isso, o navegador aplicaria
+     um negrito sintético (h1-h3 são "bold" por padrão), o que distorce
+     a fonte em vez de usar o alto contraste natural dela. */
+  font-weight: 600;
+  font-synthesis-weight: none;
 }
 
 .wrap {
@@ -32,12 +37,37 @@ h1, h2, h3 {
 }
 
 .site-header {
-  background: #000;
+  background: transparent;
 }
 
-.site-header .wrap {
+.site-header__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
   padding-top: 1rem;
   padding-bottom: 1rem;
+}
+
+.site-header__nav a {
+  color: #222;
+  text-decoration: none;
+  font-weight: 600;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
+}
+
+.site-header__nav a:hover {
+  color: var(--color-accent);
+}
+
+/* flex: 1 0 100% força o próximo item a ocupar sozinho a linha de baixo,
+   com a largura exata da caixa de conteúdo (sem o padding lateral do
+   header) — a mesma largura ocupada pelo grid de capas em main.wrap. */
+.site-header__underline {
+  flex: 1 0 100%;
+  height: 0;
+  margin-top: 1rem;
+  border-bottom: 1px solid #3a3a3a;
 }
 
 .logo {
