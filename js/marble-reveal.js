@@ -26,10 +26,18 @@ function easeOutCubic(t) {
 }
 
 async function setupMarbleReveal(container, book) {
-  const [coverImg, marbledImg] = await Promise.all([
-    loadImage(book.cover),
-    loadImage(book.marbled),
-  ]);
+  let coverImg;
+  let marbledImg;
+  try {
+    [coverImg, marbledImg] = await Promise.all([
+      loadImage(book.cover),
+      loadImage(book.marbled),
+    ]);
+  } catch (err) {
+    console.error(`[marble-reveal] Falha ao carregar imagens de "${book.title}".`, err);
+    container.classList.remove("book-cover--marbled"); // restaura a <img> original visível
+    return;
+  }
 
   const canvas = document.createElement("canvas");
   canvas.className = "cover-marble-canvas";
@@ -58,7 +66,8 @@ async function setupMarbleReveal(container, book) {
         "(ex.: `node server.js` na pasta do projeto) e recarregue a página.",
       err
     );
-    return; // mantém a <img> original visível, sem o efeito
+    container.classList.remove("book-cover--marbled"); // restaura a <img> original visível
+    return;
   }
 
   container.appendChild(canvas);
@@ -113,28 +122,53 @@ async function setupMarbleReveal(container, book) {
     ctx.putImageData(frame, 0, 0);
   }
 
+  // Estado inicial: nasce totalmente "marbled" (t=0.5 = limiar no máximo,
+  // todo pixel revelado), não a capa normal — a entrada na página começa
+  // mostrando a arte marbled, e só depois transiciona pra capa (ver
+  // revealCoverOnce, chamado de fora após a animação de tamanho).
+  renderAtPhase(0.5);
+
   let animationFrame = null;
   let isPulsing = false;
 
-  function step(now, startTime) {
-    const t = Math.min((now - startTime) / PULSE_MS, 1);
-    renderAtPhase(t);
-    if (t < 1) {
-      animationFrame = requestAnimationFrame((n) => step(n, startTime));
-    } else {
-      animationFrame = null;
-      isPulsing = false;
+  // Roda a fase de t=fromT até t=toT (na escala 0-1 usada por renderAtPhase)
+  // ao longo de durationMs, chamando onDone ao fim. Reaproveitado tanto
+  // pelo pulso completo do hover (0 -> 1) quanto pela transição única de
+  // carregamento (0.5 -> 1, só a metade que "esconde" o marbled).
+  function runPhaseAnimation(fromT, toT, durationMs, onDone) {
+    if (isPulsing) return;
+    isPulsing = true;
+    const start = performance.now();
+    function frame(now) {
+      const rawT = Math.min((now - start) / durationMs, 1);
+      renderAtPhase(fromT + (toT - fromT) * rawT);
+      if (rawT < 1) {
+        animationFrame = requestAnimationFrame(frame);
+      } else {
+        animationFrame = null;
+        isPulsing = false;
+        if (onDone) onDone();
+      }
     }
+    animationFrame = requestAnimationFrame(frame);
   }
 
   // Efeito passageiro: no hover, revela a versão marbled e, em seguida,
   // volta sozinho pra capa normal — não fica "grudado" na troca.
   function playPulse() {
-    if (isPulsing) return;
-    isPulsing = true;
-    animationFrame = requestAnimationFrame((now) => step(now, now));
+    runPhaseAnimation(0, 1, PULSE_MS);
+  }
+
+  // Transição única (sem volta): sai do estado "totalmente marbled" (t=0.5,
+  // já aplicado como estado inicial acima) e revela a capa normal, usando
+  // a mesma lógica/threshold de luminância da segunda metade do pulso.
+  // Usada na sequência de entrada da página.
+  function revealCoverOnce(onDone) {
+    runPhaseAnimation(0.5, 1, PULSE_MS / 2, onDone);
   }
 
   container.addEventListener("mouseenter", playPulse);
   container.addEventListener("focus", playPulse);
+
+  return { revealCoverOnce };
 }

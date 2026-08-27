@@ -7,7 +7,7 @@ const BOOKS = [
     marbled: "images/fisiologia-do-casamento-MARBLED.png",
     buyLink: "https://amzn.to/3vf93FX",
     buyText: "Compre já o seu exemplar",
-    featured: true,
+    date: "2024-03-15",
     html: `
       <p>Uma das primeiras obras de Honoré de Balzac, um ensaio ferino, provocador e hilário sobre o casamento nas classes ricas e ociosas da França do começo do século XIX.</p>
       <img src="images/fisiologia-balzac-portrait.jpg" alt="Retrato de Honoré de Balzac">
@@ -28,6 +28,7 @@ const BOOKS = [
     marbled: "images/ultimos-pensamentos-MARBLED.png",
     buyLink: "https://amzn.to/3QdEjgc",
     buyText: "Compre já o seu exemplar",
+    date: "2023-10-11",
     html: `
       <img src="images/ultimos-pensamentos-extra-1.png" alt="Imagem ilustrativa de Últimos Pensamentos">
       <p>Jules Henri Poincaré (1854–1912), o grande matemático e filósofo da ciência francês, foi descrito como o último universalista da matemática. Dentre tantos feitos, seu trabalho contribuiu com o desenvolvimento da topologia, da teoria da relatividade e até mesmo da moderna teoria do caos, ao perceber o comportamento caótico em sistemas dinâmicos, em seu trabalho sobre o problema dos três corpos.</p>
@@ -43,6 +44,7 @@ const BOOKS = [
     marbled: "images/em-nome-da-imagem-MARBLED.png",
     buyLink: "https://amzn.to/3GndDDR",
     buyText: "Compre agora o seu exemplar!",
+    date: "2022-12-29",
     html: `
       <h3>Um romance perturbador sobre os limites éticos da arte</h3>
       <p>Edgar Meirelles é um fotógrafo publicitário bem-sucedido, porém enfastiado com sua situação. Quando não está fotografando carros, eletrodomésticos e modelos em roupas íntimas para grandes lojas de varejo, ele realiza suas pequenas mostras de fotografia artística. Porém, isso não é suficiente.</p>
@@ -65,6 +67,7 @@ const BOOKS = [
     marbled: "images/noventa-e-tres-MARBLED.png",
     buyLink: "https://amzn.to/3if7rFa",
     buyText: "Compre agora o seu exemplar",
+    date: "2022-08-31",
     html: `
       <h3>O último romance de Victor Hugo! Uma dramática história sobre a Guerra Civil durante a Revolução Francesa.</h3>
       <img src="images/noventa-e-tres-extra-1.png" alt="Imagem ilustrativa de Noventa e três">
@@ -88,6 +91,7 @@ const BOOKS = [
     marbled: "images/defesa-pessoal-jiu-jitsu-MARBLED.png",
     buyLink: "https://amzn.to/3LCbo1r",
     buyText: "Compre agora o seu exemplar!",
+    date: "2022-08-28",
     html: `
       <h3>Uma obra inédita no Brasil, do pioneiro do Jiu-Jitsu Mitsuyo Maeda, o Conde Koma, o famoso lutador que ensinou Carlos Gracie e deu origem ao Jiu-Jitsu Brasileiro</h3>
       <p>Inédito em língua portuguesa, a Editora 93 traz ao público um importante registro da história das artes marciais modernas, o livro <em>Defesa pessoal ou Jiu-Jitsu ao alcance de todos</em>, de Mitsuyo Maeda (1878–1941), o famoso Conde Koma, lendário lutador japonês.</p>
@@ -104,6 +108,7 @@ const BOOKS = [
     marbled: "images/a-estrela-do-sul-MARBLED.png",
     buyLink: "https://amzn.to/3TqgrWj",
     buyText: "Compre agora seu exemplar",
+    date: "2022-08-20",
     html: `
       <h3>Cobiça e sede de conhecimento se põem nesse romance de Júlio Verne, sobre a mineração de diamantes na África Austral</h3>
       <h3>A busca pela Estrela do Sul</h3>
@@ -129,6 +134,7 @@ const BOOKS = [
     marbled: "images/o-vaqueano-MARBLED.png",
     buyLink: "https://amzn.to/3Rkom69",
     buyText: "Compre agora o seu exemplar!",
+    date: "2022-07-04",
     html: `
       <h3>O romance precursor da literatura regionalista gaúcha</h3>
       <p>Uma grande elegia aos pagos gaúchos. É entre a magnífica descrição das enregeladas campanhas de Vacaria que vamos conhecer José de Avençal, o Vaqueano; homem que conhece cada palmo dos pampas gaúchos, e conhecendo todos os atalhos, todas as sendas, guia Giuseppe Garibaldi, Bento Gonçalves e David Canabarro rumo a Laguna. Com a Revolução Farroupilha de fundo, temos uma história de amor e vingança, protagonizado pelo vaqueano, um homem circunspecto, soturno, traquejado na cavalgada, na caça e na peleja, marcado por uma tragédia em seu passado, assombrado pelo clamor de vingança em conflito com o amor de sua vida.</p>
