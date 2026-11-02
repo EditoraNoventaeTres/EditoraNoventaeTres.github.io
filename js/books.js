@@ -30,7 +30,6 @@ const BOOKS = [
     buyText: "Compre já o seu exemplar",
     date: "2023-10-11",
     html: `
-      <img src="images/ultimos-pensamentos-extra-1.png" alt="Imagem ilustrativa de Últimos Pensamentos">
       <p>Jules Henri Poincaré (1854–1912), o grande matemático e filósofo da ciência francês, foi descrito como o último universalista da matemática. Dentre tantos feitos, seu trabalho contribuiu com o desenvolvimento da topologia, da teoria da relatividade e até mesmo da moderna teoria do caos, ao perceber o comportamento caótico em sistemas dinâmicos, em seu trabalho sobre o problema dos três corpos.</p>
       <img src="images/ultimos-pensamentos-extra-2.png" alt="Imagem ilustrativa de Últimos Pensamentos">
       <p>Em seu último livro, que temos a honra de trazer novamente ao público brasileiro, Poincaré nos brinda com nove artigos que perpassam vários temas, passando por considerações sobre o conceito de espaço e tempo na psicologia, na física e na matemática, a relação entre a matemática e a lógica, o nascente campo da mecânica quântica e considerações sobre a ética na pesquisa científica.</p>
