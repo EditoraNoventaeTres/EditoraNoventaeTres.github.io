@@ -24,7 +24,7 @@ body {
   flex-direction: column;
   font-family: var(--font-body);
   color: var(--color-text);
-  background: var(--color-bg) url("../images/background_marbled_DoF.png") center center / cover no-repeat fixed;
+  background: var(--color-bg) url("../images/background_marbled_DoF.webp") center center / cover no-repeat fixed;
   line-height: 1.5;
 }
 

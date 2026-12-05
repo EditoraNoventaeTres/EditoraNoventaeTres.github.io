@@ -71,6 +71,7 @@ async function setupMarbleReveal(container, book) {
   }
 
   container.appendChild(canvas);
+  container.classList.add("book-cover--marbled");
   const pixelCount = WORK_W * WORK_H;
   const lum = new Float32Array(pixelCount);
   let minLum = Infinity;

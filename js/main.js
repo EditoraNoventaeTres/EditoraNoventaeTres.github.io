@@ -1,9 +1,5 @@
 document.getElementById("year").textContent = new Date().getFullYear();
 
-// Precisa bater com o valor usado em style.css:
-// .book-cover { animation-delay: calc(var(--stagger, 0) * 120ms); }
-const STAGGER_MS = 120;
-
 const grid = document.getElementById("book-grid");
 const modal = document.getElementById("book-modal");
 const modalImage = document.getElementById("modal-image");
@@ -28,53 +24,36 @@ const featuredBook = pickFeaturedBook();
 // lista de renderização, e os demais mantêm a ordem original de BOOKS.
 const booksInRenderOrder = [featuredBook, ...BOOKS.filter((book) => book !== featuredBook)];
 
-// Guarda, na ordem de renderização, a promise de setup de cada capa com
-// marbled — usada depois pra tocar a sequência de revelação "uma por uma".
-const marbledEntries = [];
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+const marbleBooks = new WeakMap();
+const marbleObserver = new IntersectionObserver((entries, observer) => {
+  for (const entry of entries) {
+    if (!entry.isIntersecting) continue;
+    const cover = entry.target;
+    observer.unobserve(cover);
+    if (reducedMotion.matches) continue;
+    setupMarbleReveal(cover, marbleBooks.get(cover)).then(controls => {
+      if (controls) controls.revealCoverOnce();
+    });
+  }
+});
 
 booksInRenderOrder.forEach((book, index) => {
   const cover = document.createElement("button");
   cover.type = "button";
   cover.className = "book-cover";
   if (book === featuredBook) cover.classList.add("book-cover--featured");
-  if (book.marbled) cover.classList.add("book-cover--marbled");
-  cover.style.setProperty("--stagger", index);
+  cover.style.setProperty("--stagger", Math.min(index, 5));
   cover.setAttribute("aria-label", `${book.title}, ${book.author}`);
-  cover.innerHTML = `<img src="${book.cover}" alt="Capa do livro ${book.title}" loading="lazy">`;
+  cover.innerHTML = `<img src="${book.cover}" alt="Capa do livro ${book.title}" loading="${index === 0 ? "eager" : "lazy"}" fetchpriority="${index === 0 ? "high" : "auto"}">`;
   cover.addEventListener("click", () => openBook(book));
   grid.appendChild(cover);
 
   if (book.marbled) {
-    marbledEntries.push(setupMarbleReveal(cover, book));
+    marbleBooks.set(cover, book);
+    marbleObserver.observe(cover);
   }
 });
-
-// Depois que a animação de entrada (cover-grow-in) da última capa termina,
-// revela as versões marbled transicionando cada uma pra capa normal (mesma
-// animação de threshold usada no hover). Não espera uma terminar pra
-// começar a próxima — só aplica entre elas o mesmo intervalo (STAGGER_MS)
-// usado no escalonamento da animação de entrada, então elas se sobrepõem.
-const lastCover = grid.lastElementChild;
-if (lastCover) {
-  lastCover.addEventListener(
-    "animationend",
-    (event) => {
-      if (event.animationName !== "cover-grow-in") return;
-      revealMarbledCoversStaggered();
-    },
-    { once: true }
-  );
-}
-
-function revealMarbledCoversStaggered() {
-  marbledEntries.forEach((entryPromise, i) => {
-    setTimeout(async () => {
-      const controls = await entryPromise;
-      if (!controls) return; // setup falhou (ex.: canvas tainted) — pula
-      controls.revealCoverOnce();
-    }, i * STAGGER_MS);
-  });
-}
 
 // A capa em destaque ocupa 2 colunas + 2 linhas do grid. Deixar o
 // tamanho dela só pro CSS Grid resolver (via aspect-ratio) acumula

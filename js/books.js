@@ -9,7 +9,7 @@ const BOOKS = [
     "buyLink": null,
     "buyText": "Compre o seu exemplar",
     "date": "2026",
-    "html": "<p>Cefalópodes gigantes chegam à costa inglesa. Um homem comum descobre que pode fazer milagres e mal sabe por onde começar. Numa loja de bugigangas, um ovo de cristal dá para as paisagens de outro mundo. Em doze contos, H. G. Wells leva a curiosidade de um cientista a situações em que quase tudo parece impossível.</p>\n<p>Entre a ameaça de uma estrela que avança em direção à Terra e as façanhas de um taxidermista, Wells muda de registro sem perder o gosto por testemunhas, detalhes e hipóteses. A coletânea inclui <em>No Abismo</em>, <em>O Quarto Vermelho</em> e <em>Os Argonautas do Ar</em>, em nova tradução direta do inglês.</p>"
+    "html": "<p>Cefalópodes gigantes chegam à costa inglesa. Um homem comum descobre que pode fazer milagres e mal sabe por onde começar. Numa loja de bugigangas, um ovo de cristal dá para as paisagens de outro mundo. Em doze contos, H. G. Wells leva a curiosidade de um cientista a situações em que quase tudo parece impossível.</p>\n<h3>Do fundo do mar a outros mundos</h3>\n<p>Em <em>O Notável Caso dos Olhos de Davidson</em>, uma alteração da visão põe em dúvida o que significa estar presente num lugar. Já <em>Os Triunfos de um Taxidermista</em> explora a facilidade com que um relato bem contado pode passar por verdadeiro. Wells empresta aos dois contos a mesma atenção ao detalhe e deixa que o leitor decida até onde acreditar no narrador.</p>\n<p>Entre a ameaça de uma estrela que avança em direção à Terra e as façanhas de um taxidermista, Wells muda de registro sem perder o gosto por testemunhas, detalhes e hipóteses. A coletânea inclui <em>No Abismo</em>, <em>O Quarto Vermelho</em> e <em>Os Argonautas do Ar</em>, em nova tradução direta do inglês.</p>"
   },
   {
     "slug": "historia-de-um-crime",
@@ -21,7 +21,7 @@ const BOOKS = [
     "buyLink": null,
     "buyText": "Compre o seu exemplar",
     "date": "2026",
-    "html": "<p>Na madrugada de 2 de dezembro de 1851, tropas ocupam Paris e deputados são presos. Luís Bonaparte dissolve a Assembleia que jurara defender. Victor Hugo, então deputado, participa da resistência e narra quatro dias de reuniões clandestinas, barricadas e violência nas ruas da capital.</p>\n<p>Escrito no exílio e publicado em 1877 e 1878, <em>História de um Crime</em> acompanha o golpe que pôs fim à Segunda República francesa. As notas e as 31 ilustrações de época da Maison de Victor Hugo ajudam a situar os acontecimentos. A edição reúne ainda passagens que ficaram fora da versão definitiva e comentários da imprensa da época.</p>"
+    "html": "<p>Na madrugada de 2 de dezembro de 1851, tropas ocupam Paris e deputados são presos. Luís Bonaparte dissolve a Assembleia que jurara defender. Victor Hugo, então deputado, participa da resistência e narra quatro dias de reuniões clandestinas, barricadas e violência nas ruas da capital.</p>\n<h3>Paris durante o golpe</h3>\n<p>Hugo acompanha a resistência desde as reuniões clandestinas até as barricadas do faubourg Saint-Antoine, onde cai o deputado Baudin. Em 4 de dezembro, a repressão chega aos bulevares. Ao seguir quem tenta reagir ao golpe, o relato mostra como a dissolução da Assembleia se transforma, em questão de dias, em violência aberta nas ruas.</p>\n<p>Escrito no exílio e publicado em 1877 e 1878, <em>História de um Crime</em> acompanha o golpe que pôs fim à Segunda República francesa. As notas e as 31 ilustrações de época da Maison de Victor Hugo ajudam a situar os acontecimentos. A edição reúne ainda passagens que ficaram fora da versão definitiva e comentários da imprensa da época.</p>"
   },
   {
     "slug": "han-da-islandia",
@@ -33,7 +33,7 @@ const BOOKS = [
     "buyLink": null,
     "buyText": "Compre o seu exemplar",
     "date": "2026",
-    "html": "<p>Na Noruega de 1699, Ordener Guldenlew procura provas que possam libertar o conde Griffenfeld, pai de Ethel, a mulher que ama. Enquanto atravessa as montanhas, ouve falar de Han, um homem vindo da Islândia que aterroriza a região. Entre mineiros em revolta, carrascos e guardiões de necrotério, a busca de Ordener toma um rumo inesperado.</p>\n<p>Primeiro romance de Victor Hugo, publicado anonimamente em 1823, <em>Han da Islândia</em> combina aventura, terror gótico e sátira. Esta edição traz o texto integral, os prefácios de 1823 e 1833, notas explicativas e 69 gravuras de edições do século XIX do acervo da Maison de Victor Hugo.</p>"
+    "html": "<p>Na Noruega de 1699, Ordener Guldenlew procura provas que possam libertar o conde Griffenfeld, pai de Ethel, a mulher que ama. Enquanto atravessa as montanhas, ouve falar de Han, um homem vindo da Islândia que aterroriza a região. Entre mineiros em revolta, carrascos e guardiões de necrotério, a busca de Ordener toma um rumo inesperado.</p>\n<h3>O primeiro romance de Victor Hugo</h3>\n<p>O carrasco Orugix e Spiagudry, o guardião do necrotério, dão um tom próprio à aventura de Ordener. Entre as ameaças do caminho aparecem o humor, a covardia e o grotesco. As epígrafes de Walter Scott, Maturin e Goethe situam o romance entre as leituras do jovem Hugo, e os prefácios permitem acompanhar como o próprio autor voltou a olhar para sua estreia dez anos depois.</p>\n<p>Primeiro romance de Victor Hugo, publicado anonimamente em 1823, <em>Han da Islândia</em> combina aventura, terror gótico e sátira. Esta edição traz o texto integral, os prefácios de 1823 e 1833, notas explicativas e 69 gravuras de edições do século XIX do acervo da Maison de Victor Hugo.</p>"
   },
   {
     "slug": "o-livro-das-lendas",
@@ -45,7 +45,7 @@ const BOOKS = [
     "buyLink": null,
     "buyText": "Compre o seu exemplar",
     "date": "2026",
-    "html": "<p>Numa noite de Natal, a neve cobre uma floresta sueca. Em outra história, um violinista encontra o espírito das águas. Nos nove contos de <em>O Livro das Lendas</em>, Selma Lagerlöf aproxima o maravilhoso da vida cotidiana, das aldeias escandinavas às ruas de Jerusalém.</p>\n<p>Publicada em 1908, a coletânea acompanha personagens que enfrentam a pobreza, a intolerância e a perda. A tradução de Pepita de Leão conserva expressões de época que dão às histórias a cadência da narrativa oral em português.</p>"
+    "html": "<p>Numa noite de Natal, a neve cobre uma floresta sueca. Em outra história, um violinista encontra o espírito das águas. Nos nove contos de <em>O Livro das Lendas</em>, Selma Lagerlöf aproxima o maravilhoso da vida cotidiana, das aldeias escandinavas às ruas de Jerusalém.</p>\n<h3>Entre o cotidiano e o maravilhoso</h3>\n<p>Uma jovem enfrenta a condenação da comunidade depois de ser abandonada. Um pastor se vê diante de uma mina de prata. Em cada história, Lagerlöf dá espaço às decisões de gente comum e aos gestos de compaixão que podem mudar seu destino. A tradição oral escandinava convive com cenas da vida rural e com perguntas sobre justiça, culpa e perdão.</p>\n<p>Publicada em 1908, a coletânea acompanha personagens que enfrentam a pobreza, a intolerância e a perda. A tradução de Pepita de Leão conserva expressões de época que dão às histórias a cadência da narrativa oral em português.</p>"
   },
   {
     "slug": "o-teatro-de-machado-de-assis",
@@ -57,7 +57,7 @@ const BOOKS = [
     "buyLink": null,
     "buyText": "Compre o seu exemplar",
     "date": "2026",
-    "html": "<p>Antes e depois de <em>Dom Casmurro</em>, Machado de Assis escreveu para o palco. Em suas comédias e provérbios dramáticos, salões, casamentos e ambições políticas dão lugar à ironia que atravessa sua obra. O volume percorre peças como <em>Hoje avental, amanhã luva</em>, <em>O caminho da porta</em> e <em>Lição de botânica</em>.</p>\n<p>A edição inclui três fantasias inteiramente dialogadas que Machado publicou sob o pseudônimo Eleazar e que costumam ser lidas como contos. Uma nota editorial explica a inclusão, e as cartas relacionadas a <em>O caminho da porta</em> acompanham as peças.</p>"
+    "html": "<p>Antes e depois de <em>Dom Casmurro</em>, Machado de Assis escreveu para o palco. Em suas comédias e provérbios dramáticos, salões, casamentos e ambições políticas dão lugar à ironia que atravessa sua obra. O volume percorre peças como <em>Hoje avental, amanhã luva</em>, <em>O caminho da porta</em> e <em>Lição de botânica</em>.</p>\n<h3>Machado no palco</h3>\n<p>O casamento, os ciúmes e os mal-entendidos oferecem às personagens ocasiões de dizer mais do que pretendiam. Em <em>Quase ministro</em>, a ambição política também entra em cena. Já <em>Uma ode de Anacreonte</em> leva o leitor à Grécia antiga, longe dos salões em que se passam tantas dessas peças. O conjunto permite acompanhar a variedade do teatro machadiano ao longo de vários anos.</p>\n<p>A edição inclui três fantasias inteiramente dialogadas que Machado publicou sob o pseudônimo Eleazar e que costumam ser lidas como contos. Uma nota editorial explica a inclusão, e as cartas relacionadas a <em>O caminho da porta</em> acompanham as peças.</p>"
   },
   {
     "slug": "judo-cultura-fisica-japonesa",
@@ -69,7 +69,7 @@ const BOOKS = [
     "buyLink": null,
     "buyText": "Compre o seu exemplar",
     "date": "2026",
-    "html": "<p>Em 1908, Sumitomo Arima publicou em Tóquio o primeiro livro sobre judô em uma língua ocidental. Discípulo de Jigoro Kano e praticante de quarto dan do Kodokan, Arima apresenta a história da arte, suas relações com a ciência e técnicas de combate ilustradas com fotografias e diagramas.</p>\n<p><em>Judô: cultura física japonesa</em> também registra as ideias de seu tempo sobre exercício, caráter e conduta. Esta edição integral preserva o prefácio de Jigoro Kano, as fotografias e os diagramas do original e acrescenta notas explicativas.</p>"
+    "html": "<p>Em 1908, Sumitomo Arima publicou em Tóquio o primeiro livro sobre judô em uma língua ocidental. Discípulo de Jigoro Kano e praticante de quarto dan do Kodokan, Arima apresenta a história da arte, suas relações com a ciência e técnicas de combate ilustradas com fotografias e diagramas.</p>\n<h3>O judô no começo do século XX</h3>\n<p>Arima dedica espaço à cultura física e à cultura mental. Além de explicar projeções e controles, discute como o exercício participa da formação do caráter e da conduta. O apêndice reúne histórias de mestres e regulamentos do Kodokan. Lido hoje, o livro ajuda a entender como um discípulo de Kano apresentou a prática a leitores de fora do Japão.</p>\n<p><em>Judô: cultura física japonesa</em> também registra as ideias de seu tempo sobre exercício, caráter e conduta. Esta edição integral preserva o prefácio de Jigoro Kano, as fotografias e os diagramas do original e acrescenta notas explicativas.</p>"
   },
   {
     "slug": "avatar",
@@ -81,7 +81,7 @@ const BOOKS = [
     "buyLink": null,
     "buyText": "Compre o seu exemplar",
     "date": "2026",
-    "html": "<p>Octave de Saville definha de amor pela condessa Prascovie Labinska, que é casada e fiel ao marido. Quando os médicos desistem do caso, o doutor Balthazar Cherbonneau propõe uma experiência que pode aproximá-lo da mulher amada, ao custo de abalar suas certezas sobre corpo e identidade.</p>\n<p>Publicada em 1856, a novela reúne o sobrenatural e a ironia de Théophile Gautier. Esta edição recupera a tradução de Salvador de Mendonça em versão revista e atualizada.</p>"
+    "html": "<p>Octave de Saville definha de amor pela condessa Prascovie Labinska, que é casada e fiel ao marido. Quando os médicos desistem do caso, o doutor Balthazar Cherbonneau propõe uma experiência que pode aproximá-lo da mulher amada, ao custo de abalar suas certezas sobre corpo e identidade.</p>\n<h3>O desejo e a identidade</h3>\n<p>De volta da Índia, Cherbonneau traz conhecimentos que escapam à medicina praticada nos salões parisienses. A proposta do médico nasce da esperança de Octave de se aproximar da condessa. Aos poucos, Gautier faz dessa esperança uma pergunta sobre o que permite reconhecer alguém. Interiores, objetos e sensações dão forma concreta ao fantástico da novela.</p>\n<p>Publicada em 1856, a novela reúne o sobrenatural e a ironia de Théophile Gautier. Esta edição recupera a tradução de Salvador de Mendonça em versão revista e atualizada.</p>"
   },
   {
     "slug": "dogra-magra",
@@ -93,7 +93,7 @@ const BOOKS = [
     "buyLink": null,
     "buyText": "Compre o seu exemplar",
     "date": "2026",
-    "html": "<p>Um jovem desperta num hospital psiquiátrico sem lembrar seu nome. Do outro lado da parede, uma moça diz ser sua noiva. Dois médicos lhe oferecem versões diferentes do passado, e os documentos que ele recebe sugerem que talvez esteja envolvido em um crime.</p>\n<p>Publicado no Japão em 1935, <em>Dogra Magra</em> combina investigação policial e horror psicológico. Recortes de jornal, depoimentos, uma tese sobre os sonhos de um feto e o relato de um filme fazem parte de um enigma em que a memória do próprio investigador está sob suspeita.</p>"
+    "html": "<p>Um jovem desperta num hospital psiquiátrico sem lembrar seu nome. Do outro lado da parede, uma moça diz ser sua noiva. Dois médicos lhe oferecem versões diferentes do passado, e os documentos que ele recebe sugerem que talvez esteja envolvido em um crime.</p>\n<h3>Uma investigação feita de documentos</h3>\n<p>Os documentos chegam ao leitor à medida que o rapaz tenta recompor seu passado. Um depoimento pode mudar o sentido de um recorte de jornal, e uma história de família pode sugerir outra leitura dos acontecimentos no hospital. Yumeno faz da leitura dessas versões parte da investigação e mantém em aberto quanto o protagonista pode confiar no que recorda.</p>\n<p>Publicado no Japão em 1935, <em>Dogra Magra</em> combina investigação policial e horror psicológico. Recortes de jornal, depoimentos, uma tese sobre os sonhos de um feto e o relato de um filme fazem parte de um enigma em que a memória do próprio investigador está sob suspeita.</p>"
   },
   {
     "slug": "ciencia-e-metodo",
@@ -105,7 +105,7 @@ const BOOKS = [
     "buyLink": null,
     "buyText": "Compre o seu exemplar",
     "date": "2026",
-    "html": "<p>De onde vem uma ideia matemática? Henri Poincaré recorda uma descoberta que lhe ocorreu ao subir num ônibus e examina como a intuição pode anteceder a demonstração. Publicado em 1908, <em>Ciência e método</em> também pergunta como o cientista escolhe os fatos que vale a pena investigar.</p>\n<p>O livro passa pela invenção matemática, pelo acaso, pelo ensino e pela lógica. Poincaré acompanha ainda os problemas que o rádio e os elétrons trouxeram à mecânica e as investigações sobre a Via Láctea e a forma da Terra. As notas da edição identificam as referências e situam os debates da época.</p>"
+    "html": "<p>De onde vem uma ideia matemática? Henri Poincaré recorda uma descoberta que lhe ocorreu ao subir num ônibus e examina como a intuição pode anteceder a demonstração. Publicado em 1908, <em>Ciência e método</em> também pergunta como o cientista escolhe os fatos que vale a pena investigar.</p>\n<h3>Como se escolhe um problema</h3>\n<p>O episódio do ônibus dá ao leitor uma entrada no modo como Poincaré pensa a invenção. Da experiência de formular uma ideia, ele passa às decisões que orientam o trabalho científico, como escolher um problema ou distinguir os fatos promissores entre muitos dados possíveis. Ao tratar de disciplinas diferentes, volta à pergunta sobre o que vale a pena observar.</p>\n<p>O livro passa pela invenção matemática, pelo acaso, pelo ensino e pela lógica. Poincaré acompanha ainda os problemas que o rádio e os elétrons trouxeram à mecânica e as investigações sobre a Via Láctea e a forma da Terra. As notas da edição identificam as referências e situam os debates da época.</p>"
   },
   {
     "slug": "manuscrito-encontrado-em-saragoca",
@@ -117,14 +117,14 @@ const BOOKS = [
     "buyLink": null,
     "buyText": "Compre o seu exemplar",
     "date": "2026",
-    "html": "<p>Durante o cerco de Saragoça, um oficial francês encontra um manuscrito numa casa abandonada. Seu narrador, Alphonse van Worden, atravessa a Sierra Morena a caminho de Madri. Depois de ouvir um segredo de família numa estalagem tida por assombrada, desperta ao pé de uma forca.</p>\n<p>Cada encontro abre uma nova história, contada por salteadores, peregrinos ou cabalistas. Entre o fantástico, a aventura e o humor, a edição apresenta a tradução integral da redação de 1810, organizada em 61 jornadas, com notas sobre os costumes e as alusões do romance.</p>"
+    "html": "<p>Durante o cerco de Saragoça, um oficial francês encontra um manuscrito numa casa abandonada. Seu narrador, Alphonse van Worden, atravessa a Sierra Morena a caminho de Madri. Depois de ouvir um segredo de família numa estalagem tida por assombrada, desperta ao pé de uma forca.</p>\n<h3>Histórias dentro de histórias</h3>\n<p>As aventuras contadas ao capitão atravessam conventos, palácios e estradas. Algumas personagens narram episódios que esclarecem um encontro anterior. Outras fazem Alphonse duvidar até do que viu com os próprios olhos. A estrutura em jornadas dá espaço para que o mistério do capitão conviva com a comédia, os duelos e os amores clandestinos das histórias que ele escuta.</p>\n<p>Cada encontro abre uma nova história, contada por salteadores, peregrinos ou cabalistas. Entre o fantástico, a aventura e o humor, a edição apresenta a tradução integral da redação de 1810, organizada em 61 jornadas, com notas sobre os costumes e as alusões do romance.</p>"
   },
   {
     slug: "fisiologia-do-casamento",
     title: "Fisiologia do Casamento",
     author: "de Honoré de Balzac",
-    cover: "images/fisiologia-do-casamento.png",
-    marbled: "images/fisiologia-do-casamento-MARBLED.png",
+    cover: "images/fisiologia-do-casamento.webp",
+    marbled: "images/fisiologia-do-casamento-MARBLED.webp",
     buyLink: "https://amzn.to/3vf93FX",
     buyText: "Compre já o seu exemplar",
     date: "2024-03-15",
@@ -144,8 +144,8 @@ const BOOKS = [
     slug: "ultimos-pensamentos",
     title: "Últimos Pensamentos",
     author: "de Henri Poincaré",
-    cover: "images/ultimos-pensamentos.png",
-    marbled: "images/ultimos-pensamentos-MARBLED.png",
+    cover: "images/ultimos-pensamentos.webp",
+    marbled: "images/ultimos-pensamentos-MARBLED.webp",
     buyLink: "https://amzn.to/3QdEjgc",
     buyText: "Compre já o seu exemplar",
     date: "2023-10-11",
@@ -159,8 +159,8 @@ const BOOKS = [
     slug: "em-nome-da-imagem",
     title: "Em nome da imagem",
     author: "de Philipi Schneider",
-    cover: "images/em-nome-da-imagem.png",
-    marbled: "images/em-nome-da-imagem-MARBLED.png",
+    cover: "images/em-nome-da-imagem.webp",
+    marbled: "images/em-nome-da-imagem-MARBLED.webp",
     buyLink: "https://amzn.to/3GndDDR",
     buyText: "Compre agora o seu exemplar!",
     date: "2022-12-29",
@@ -182,8 +182,8 @@ const BOOKS = [
     slug: "noventa-e-tres",
     title: "Noventa e três",
     author: "de Victor Hugo",
-    cover: "images/noventa-e-tres.png",
-    marbled: "images/noventa-e-tres-MARBLED.png",
+    cover: "images/noventa-e-tres.webp",
+    marbled: "images/noventa-e-tres-MARBLED.webp",
     buyLink: "https://amzn.to/3if7rFa",
     buyText: "Compre agora o seu exemplar",
     date: "2022-08-31",
@@ -206,8 +206,8 @@ const BOOKS = [
     slug: "defesa-pessoal-jiu-jitsu",
     title: "Defesa pessoal ou Jiu-Jitsu ao alcance de todos",
     author: "de Mitsuyo Maeda",
-    cover: "images/defesa-pessoal-jiu-jitsu.png",
-    marbled: "images/defesa-pessoal-jiu-jitsu-MARBLED.png",
+    cover: "images/defesa-pessoal-jiu-jitsu.webp",
+    marbled: "images/defesa-pessoal-jiu-jitsu-MARBLED.webp",
     buyLink: "https://amzn.to/3LCbo1r",
     buyText: "Compre agora o seu exemplar!",
     date: "2022-08-28",
@@ -223,8 +223,8 @@ const BOOKS = [
     slug: "a-estrela-do-sul",
     title: "A Estrela do Sul",
     author: "de Júlio Verne",
-    cover: "images/a-estrela-do-sul.png",
-    marbled: "images/a-estrela-do-sul-MARBLED.png",
+    cover: "images/a-estrela-do-sul.webp",
+    marbled: "images/a-estrela-do-sul-MARBLED.webp",
     buyLink: "https://amzn.to/3TqgrWj",
     buyText: "Compre agora seu exemplar",
     date: "2022-08-20",
@@ -249,8 +249,8 @@ const BOOKS = [
     slug: "o-vaqueano",
     title: "O Vaqueano",
     author: "de Apolinário Porto-Alegre",
-    cover: "images/o-vaqueano.png",
-    marbled: "images/o-vaqueano-MARBLED.png",
+    cover: "images/o-vaqueano.webp",
+    marbled: "images/o-vaqueano-MARBLED.webp",
     buyLink: "https://amzn.to/3Rkom69",
     buyText: "Compre agora o seu exemplar!",
     date: "2022-07-04",
