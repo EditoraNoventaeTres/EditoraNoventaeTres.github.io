@@ -89,7 +89,7 @@ const BOOKS = [
     "author": "de Kyūsaku Yumeno",
     "cover": "images/catalogo-2026/dogra-magra.webp",
     "marbled": "images/catalogo-2026/dogra-magra-marbled.webp",
-    "marbledSource": "pexels-turgay-koca-15273583.jpg",
+    "marbledSource": "pexels-turgay-koca-14918705.jpg",
     "buyLink": null,
     "buyText": "Compre o seu exemplar",
     "date": "2026",
