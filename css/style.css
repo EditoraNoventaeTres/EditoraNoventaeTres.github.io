@@ -94,6 +94,7 @@ main.wrap {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
   grid-auto-flow: dense;
+  grid-auto-rows: 1fr;
   gap: 1em;
 }
 
@@ -135,26 +136,25 @@ main.wrap {
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
 }
 
-/* Livro em destaque: ocupa 2 colunas e 2 linhas. Mantém o aspect-ratio
-   herdado de .book-cover como estado inicial só pra evitar um tamanho
-   indefinido/instável (que dependia do carregamento das imagens e podia
-   quebrar o grid) até o JS medir e aplicar o tamanho exato em px — ver
-   syncFeaturedCoverSize em main.js. Esse aspect-ratio inicial fica uns
-   pixels maior que o alvo, mas dura só 1 frame antes do JS corrigir. */
+/* A capa em destaque preenche as duas linhas definidas pelas capas menores. */
 .book-cover--featured {
   grid-column: span 2;
   grid-row: span 2;
+  align-self: stretch;
+  aspect-ratio: auto;
+}
+
+.book-cover--featured img {
+  position: absolute;
+  inset: 0;
 }
 
 @media (max-width: 480px) {
   .book-cover--featured {
     grid-column: span 1;
     grid-row: span 1;
-    /* Sem o span de 2, ela vira uma capa normal — volta a usar
-       aspect-ratio em vez do tamanho exato em px calculado via JS. */
+    width: 100% !important;
     aspect-ratio: var(--cover-ratio);
-    width: auto !important;
-    height: auto !important;
   }
 }
 

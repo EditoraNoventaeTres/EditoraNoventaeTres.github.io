@@ -55,20 +55,11 @@ booksInRenderOrder.forEach((book, index) => {
   }
 });
 
-// A capa em destaque ocupa 2 colunas + 2 linhas do grid. Deixar o
-// tamanho dela só pro CSS Grid resolver (via aspect-ratio) acumula
-// alguns pixels de diferença por causa de arredondamento de subpixel
-// nas colunas em fr. Aqui medimos o tamanho real de uma capa normal já
-// renderizada e aplicamos o dobro (+ o gap) direto em px, garantindo
-// que a altura bata exatamente com "2 linhas normais + 1 gap".
+// Mantém a largura anterior do destaque. A altura acompanha as linhas do grid.
 const FEATURED_BREAKPOINT = window.matchMedia("(max-width: 480px)");
 
 function syncFeaturedCoverSize() {
-  if (FEATURED_BREAKPOINT.matches) {
-    // Abaixo do breakpoint o destaque vira uma capa normal (span 1);
-    // o CSS cuida do tamanho via aspect-ratio, sem overrides em px.
-    return;
-  }
+  if (FEATURED_BREAKPOINT.matches) return;
   const featured = grid.querySelector(".book-cover--featured");
   const normal = grid.querySelector(".book-cover:not(.book-cover--featured)");
   if (!featured || !normal) return;
@@ -79,7 +70,6 @@ function syncFeaturedCoverSize() {
   // caso rode antes da animação terminar.
   const gap = parseFloat(getComputedStyle(grid).columnGap) || 0;
   featured.style.width = `${normal.offsetWidth * 2 + gap}px`;
-  featured.style.height = `${normal.offsetHeight * 2 + gap}px`;
 }
 
 // Em vez de medir uma única vez (o que é uma corrida contra o carregamento
