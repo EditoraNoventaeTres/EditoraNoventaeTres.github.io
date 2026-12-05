@@ -310,3 +310,6 @@ main.wrap {
     margin: 0 auto;
   }
 }
+
+.buy-button:disabled { cursor: default; opacity: .68; }
+.buy-pending { display: block; margin-top: .5rem; }

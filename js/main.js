@@ -125,9 +125,13 @@ async function openBook(book) {
   modalAuthor.textContent = book.author;
   modalBody.innerHTML = book.html;
   const buyText = book.buyText || "Compre agora o seu exemplar!";
-  modalBuy.innerHTML = book.buyLink
-    ? `<a href="${book.buyLink}" target="_blank" rel="noopener" class="buy-button">${buyText}</a>`
-    : "";
+  const buyLink = LINKS_DE_COMPRA[book.slug]?.trim() || book.buyLink;
+  modalBuy.innerHTML = buyLink
+    ? `<a target="_blank" rel="noopener" class="buy-button">${buyText}</a>`
+    : book.buyText === "Compre o seu exemplar"
+      ? '<button type="button" class="buy-button" disabled>Compre o seu exemplar</button><small class="buy-pending">Link de compra em breve</small>'
+      : "";
+  if (buyLink) modalBuy.querySelector("a").href = buyLink;
   modal.showModal();
 
   const [bgColor, buttonColor] = await Promise.all([
